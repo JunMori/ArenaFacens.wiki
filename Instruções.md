@@ -2,7 +2,7 @@
 
 Arena Facens é um jogo de sobrevivência, onde vence a pessoa que sobreviver por mais tempo e fizer a maior pontuação durante uma partida.
 
-## Atributos: 
+## Atributos
 
 * Pontuação: Colete armas e comidas para aumentar sua pontuação no decorrer do jogo.
 
@@ -10,13 +10,9 @@ Arena Facens é um jogo de sobrevivência, onde vence a pessoa que sobreviver po
 
 * Campo de visão: É o valor do raio de campo de visão do personagem o qual ele consegue detectar um item próximo.
 
-## Instruções:
+## Instruções
 
 * Renomeie o prefab Player com o seu RA.
 
 * Fazer toda a programação da lógica de decisões do seu personagem no script CharacterBehaviours dentro da pasta Scripts.
-
-## Scripts:
-
-### CharacterCommands
 
