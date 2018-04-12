@@ -28,3 +28,14 @@ Essa função faz a movimentação de um objeto para uma posição específica.
 
 ### Exemplo de utilização
 `CharacterCommands.SetPath(transform, foundItems[0].position, speed)`
+
+## CatchFood
+
+**public static void CatchFood(CharacterBehaviours character, List<GameObject> m_foodList, GameObject m_food)**
+
+A função CatchFood adiciona um objeto do tipo comida para a lista de comida do jogador, adicionando ponto e diminuindo seu nível de fome.
+
+### Parâmetros
+* character: Recebe um componente CharacterBehavirous para alterar o seu atributo de Hunger e Score.
+* m_foodList: A lista de comida preenchida pela função GetVision do script Character.
+* m_food: O objeto 
