@@ -1,5 +1,5 @@
 # CharacterCommands
-Utilizar as funções dessa classe para programar o comportamento do jogador.
+Esse script possui as principais funções para programar o comportamento do jogador.
 
 ## GetVision
 
@@ -31,11 +31,42 @@ Essa função faz a movimentação de um objeto para uma posição específica.
 
 ## CatchFood
 
-**public static void CatchFood(CharacterBehaviours character, List<GameObject> m_foodList, GameObject m_food)**
+**public static void CatchFood(CharacterBehaviours character, GameObject m_food)**
 
 A função CatchFood adiciona um objeto do tipo comida para a lista de comida do jogador, adicionando ponto e diminuindo seu nível de fome.
 
 ### Parâmetros
-* character: Recebe um componente CharacterBehavirous para alterar o seu atributo de Hunger e Score.
-* m_foodList: A lista de comida preenchida pela função GetVision do script Character.
-* m_food: O objeto 
+* m_character: Recebe um componente CharacterBehaviours para alterar o seu atributo de Hunger e Score.
+* m_food: O objeto comida que o usuário coletou e vai adicionar na lista de comida individual.
+
+### Exemplo de utilização
+`CharacterCommands.CatchFood(characterBehaviours, characterBehaviours.FoundItems [0].gameObject)`
+
+## CatchWeapon
+
+**public static void CatchWeapon(CharacterBehaviours m_character, GameObject m_weapon)**
+
+Essa função irá adicionar um objeto do tipo arma para a lista de armas do player, que irá adicionar pontos na sua classificação, porém aumenta seu peso.
+
+### Parâmetros
+* m_character: Recebe um componente CharacterBehaviours para alterar o seu atributo de Score.
+* m_weapon: O objeto arma que o usuário coletou e vai ser adicionado na lista de armas.
+
+### Exemplo de utilização
+`CharacterCommands.CatchFood(characterBehaviours, characterBehaviours.FoundItems [0].gameObject)`
+
+# Character
+
+Esse script contém as principais atributos do jogador como fome, velocidade, vida, lista de objetos que estão em sua visão, assim como seus métodos de get e set respectivos.
+
+
+
+# CharacterBehaviours
+O script CharacterBehaviours herda atributos e métodos da classe Character e possui as listas de comida e arma que irão guardar os itens coletados pelo jogador, bem como os métodos de get e set para acessar essas variáveis.
+
+##Variáveis
+*foodList: A lista de comida que será preenchida ao coletar comida e usar o método CatchFood.
+*weaponList: A lista de arma que será preenchida e armazena as armas por meio da utilização do método CatchWeapon.
+
+
+
