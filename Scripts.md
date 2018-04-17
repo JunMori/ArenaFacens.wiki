@@ -59,14 +59,21 @@ Essa função irá adicionar um objeto do tipo arma para a lista de armas do pla
 
 Esse script contém as principais atributos do jogador como fome, velocidade, vida, lista de objetos que estão em sua visão, assim como seus métodos de get e set respectivos.
 
-
+## Variáveis
+* hunger: O nível de fome do jogador.
+* sanity: O nível de sanidade.
+* health: Os pontos de vida.
+* vision: O valor do raio da visão do jogador.
+* speed: A velocidade de movimentação do personagem.
+* attack: A força de ataque do jogador.
+* score: A pontuação do jogador que aumenta ao coletar armas e comidas. 
 
 # CharacterBehaviours
 O script CharacterBehaviours herda atributos e métodos da classe Character e possui as listas de comida e arma que irão guardar os itens coletados pelo jogador, bem como os métodos de get e set para acessar essas variáveis.
 
-##Variáveis
-*foodList: A lista de comida que será preenchida ao coletar comida e usar o método CatchFood.
-*weaponList: A lista de arma que será preenchida e armazena as armas por meio da utilização do método CatchWeapon.
+## Variáveis
+* foodList: A lista de comida que será preenchida ao coletar comida e usar o método CatchFood.
+* weaponList: A lista de arma que será preenchida e armazena as armas por meio da utilização do método CatchWeapon.
 
 
 
