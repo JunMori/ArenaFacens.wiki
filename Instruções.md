@@ -14,4 +14,4 @@ Arena Facens é um jogo de sobrevivência, onde vence a pessoa que sobreviver po
 
 * Renomeie o prefab Player com o seu RA.
 
-* Fazer toda a programação da lógica de decisões do seu personagem no script CharacterBehaviours dentro da pasta Scripts.
+* Criar um novo script de C# (nomeando-o com seu RA) para fazer a programação do comportamento do jogador.
