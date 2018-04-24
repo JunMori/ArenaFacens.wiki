@@ -67,6 +67,7 @@ Esse script contém as principais atributos do jogador como fome, velocidade, vi
 * speed: A velocidade de movimentação do personagem.
 * attack: A força de ataque do jogador.
 * score: A pontuação do jogador que aumenta ao coletar armas e comidas. 
+* playerName: Nome que aparecerá durante a cena do jogo.
 
 # CharacterBehaviours
 O script CharacterBehaviours herda atributos e métodos da classe Character e possui as listas de comida e arma que irão guardar os itens coletados pelo jogador, bem como os métodos de get e set para acessar essas variáveis.
